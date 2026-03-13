@@ -1,0 +1,137 @@
+[
+{
+"career_id":"CR001",
+"name":"Backend Developer",
+"course_recommendations":[
+{"course":"BTech Computer Science Engineering","suitability":95},
+{"course":"BTech Information Technology","suitability":92},
+{"course":"BCA","suitability":85},
+{"course":"BSc Computer Science","suitability":80}
+]
+},
+
+{
+"career_id":"CR002",
+"name":"Cloud Engineer",
+"course_recommendations":[
+{"course":"BTech Computer Science Engineering","suitability":95},
+{"course":"BTech Information Technology","suitability":90},
+{"course":"BCA","suitability":82},
+{"course":"BSc Information Technology","suitability":80}
+]
+},
+
+{
+"career_id":"CR003",
+"name":"Cyber Security Analyst",
+"course_recommendations":[
+{"course":"BTech Cyber Security","suitability":95},
+{"course":"BTech Computer Science Engineering","suitability":90},
+{"course":"BSc Cyber Security","suitability":88},
+{"course":"BCA","suitability":80}
+]
+},
+
+{
+"career_id":"CR004",
+"name":"Data Analyst",
+"course_recommendations":[
+{"course":"BSc Data Science","suitability":95},
+{"course":"BTech Artificial Intelligence and Data Science","suitability":92},
+{"course":"BSc Statistics","suitability":88},
+{"course":"BCA Data Science","suitability":82}
+]
+},
+
+{
+"career_id":"CR005",
+"name":"Data Scientist",
+"course_recommendations":[
+{"course":"BTech Artificial Intelligence and Data Science","suitability":96},
+{"course":"BSc Data Science","suitability":93},
+{"course":"BTech Computer Science Engineering","suitability":88},
+{"course":"BSc Mathematics","suitability":80}
+]
+},
+
+{
+"career_id":"CR006",
+"name":"DevOps Engineer",
+"course_recommendations":[
+{"course":"BTech Computer Science Engineering","suitability":95},
+{"course":"BTech Information Technology","suitability":92},
+{"course":"BCA","suitability":85},
+{"course":"BSc Computer Science","suitability":80}
+]
+},
+
+{
+"career_id":"CR007",
+"name":"Frontend Developer",
+"course_recommendations":[
+{"course":"BCA","suitability":90},
+{"course":"BSc Information Technology","suitability":88},
+{"course":"BTech Computer Science Engineering","suitability":85}
+]
+},
+
+{
+"career_id":"CR008",
+"name":"Full Stack Developer",
+"course_recommendations":[
+{"course":"BTech Computer Science Engineering","suitability":95},
+{"course":"BCA","suitability":90},
+{"course":"BSc Computer Science","suitability":85}
+]
+},
+
+{
+"career_id":"CR009",
+"name":"Mobile App Developer",
+"course_recommendations":[
+{"course":"BCA","suitability":92},
+{"course":"BTech Computer Science Engineering","suitability":90},
+{"course":"BSc Computer Science","suitability":85}
+]
+},
+
+{
+"career_id":"CR010",
+"name":"Network Engineer",
+"course_recommendations":[
+{"course":"BTech Computer Science Engineering","suitability":90},
+{"course":"BTech Information Technology","suitability":88},
+{"course":"BSc Networking","suitability":85}
+]
+},
+
+{
+"career_id":"CR011",
+"name":"Software Engineer",
+"course_recommendations":[
+{"course":"BTech Computer Science Engineering","suitability":96},
+{"course":"BTech Information Technology","suitability":92},
+{"course":"BSc Computer Science","suitability":88},
+{"course":"BCA","suitability":85}
+]
+},
+
+{
+"career_id":"CR012",
+"name":"System Administrator",
+"course_recommendations":[
+{"course":"BSc Information Technology","suitability":90},
+{"course":"BCA","suitability":88},
+{"course":"BTech Computer Science Engineering","suitability":85}
+]
+},
+
+{
+"career_id":"CR013",
+"name":"UI UX Designer",
+"course_recommendations":[
+{"course":"BDes Design","suitability":95},
+{"course":"BCA","suitability":85}
+]
+}
+]

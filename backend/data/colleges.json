@@ -1,0 +1,18 @@
+[
+{
+ "college_id":"CL001",
+ "name":"College of Engineering Trivandrum",
+ "district":"Thiruvananthapuram",
+ "type":"Government",
+ "naac_grade":"A",
+ "courses_offered":["BTech Computer Science Engineering"]
+},
+{
+ "college_id":"CL002",
+ "name":"Government Engineering College Thrissur",
+ "district":"Thrissur",
+ "type":"Government",
+ "naac_grade":"A",
+ "courses_offered":["BTech Computer Science Engineering"]
+}
+]
